@@ -25,7 +25,7 @@ Add the following to your `pubspec.yaml` file:
 ```yaml
     ...
     dependencies:
-      HTML5: ^0.0.1
+      html5_api: ^0.0.1
     ...
 ```
 
