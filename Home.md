@@ -1,3 +1,5 @@
+
+
 # HTML5
 
 A Flutter widget for rendering HTML and CSS as Flutter widgets.
@@ -81,9 +83,12 @@ A Flutter widget for rendering HTML and CSS as Flutter widgets.
 
 Add the following to your `pubspec.yaml` file:
 
+```yaml
+    ...
     dependencies:
-      HTML5: ^3.0.0-alpha.5
-      // Or HTML5_all: ^3.0.0-alpha.5 to include table, video, audio, iframe...
+      HTML5: ^0.0.1
+    ...
+```
 
 ## Currently Supported HTML Tags:
 
@@ -736,7 +741,6 @@ Add the dependency to your pubspec.yaml:
       HTML5_math: ^3.0.0-alpha.3
 
 ```dart
-
 Widget html = Html(
     customRenders: {
       mathMatcher(): mathRender(),
@@ -756,7 +760,6 @@ with the corrected Tex string.
 #### `onMathError` example:
 
 ```dart
-
 Widget html = Html(
     customRenders: {
       mathMatcher(): mathRender(onMathError: (tex, exception, exceptionWithType) {
@@ -781,7 +784,6 @@ inside.
 Then, use the `customRender` parameter to add the widget to render Tex. It could look like this:
 
 ```dart
-
 Widget htmlWidget = Html(
   data: r"""<tex>i\hbar\frac{\partial}{\partial t}\Psi(\vec x,t) = -\frac{\hbar}{2m}\nabla^2\Psi(\vec x,t)+ V(\vec x)\Psi(\vec x,t)</tex>""",
   customRenders: {
@@ -821,7 +823,6 @@ Add the dependency to your pubspec.yaml:
       HTML5_svg: ^3.0.0-alpha.3
 
 ```dart
-
 Widget html = Html(
     customRenders: {
       svgTagMatcher(): svgTagRender(),
@@ -874,7 +875,6 @@ Add the dependency to your pubspec.yaml:
       HTML5_video: ^3.0.0-alpha.3
 
 ```dart
-
 Widget html = Html(
     customRenders: {
       videoMatcher(): videoRender(),
@@ -888,7 +888,6 @@ Widget html = Html(
    place your widget inside expanded:
 
 ```dart
-
 Widget row = Row(
     children: [
       Expanded(
