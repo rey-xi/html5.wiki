@@ -17,67 +17,6 @@ A Flutter widget for rendering HTML and CSS as Flutter widgets.
   </tr>
  </table>
 
-## Table of Contents:
-
-- [Installing](#installing)
-
-- [Currently Supported HTML Tags](#currently-supported-html-tags)
-
-- [Currently Supported CSS Attributes](#currently-supported-css-attributes)
-
-- [Currently Supported Inline CSS Attributes](#currently-supported-inline-css-attributes)
-
-- [Why HTML5?](#why-this-package)
-
-- [API Reference](#api-reference)
-
-    - [Constructors](#constructors)
-
-        - [Selectable Text](#selectable-text)
-
-    - [Parameters Table](#parameters)
-
-    - [Methods](#methods)
-
-    - [Getters](#getters)
-
-    - [Data](#data)
-
-    - [Document](#document)
-
-    - [onLinkTap](#onlinktap)
-
-    - [customRender](#customrenders)
-
-    - [onImageError](#onimageerror)
-
-    - [onImageTap](#onimagetap)
-
-    - [tagsList](#tagslist)
-
-    - [style](#style)
-
-- [Rendering Reference](#rendering-reference)
-
-    - [Image](#image)
-
-- [External Packages](#external-packages)
-
-    - [`HTML5_all`](#html5_all)
-
-    - [`HTML5_audio`](#html5_audio)
-
-    - [`HTML5_iframe`](#html5_iframe)
-
-    - [`HTML5_math`](#html5_math)
-
-    - [`HTML5_svg`](#html5_svg)
-
-    - [`HTML5_table`](#html5_table)
-
-    - [`HTML5_video`](#html5_video)
-
-- [Notes](#notes)
 
 ## Installing:
 
